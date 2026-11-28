@@ -4,6 +4,9 @@ name: Build and test
 env:
   PYTHON_VERSION: '3.13'
 
+permissions:
+  contents: read
+
 on:
   push:
     branches:
@@ -17,15 +20,15 @@ on:
       - reopened
   workflow_call:
     outputs:
-      artifact-name:
+      artifact-id:
         description: "Addon package"
-        value: ${{ jobs.build.outputs.artifact-name }}
+        value: ${{ jobs.build.outputs.artifact-id }}
 
 jobs:
   build:
     runs-on: ubuntu-latest
     outputs:
-      artifact-name: ${{ steps.upload.outputs.artifact-name }}
+      artifact-id: ${{ steps.upload.outputs.artifact-id}}
     steps:
       - uses: actions/checkout@v7
       - uses: actions/setup-go@v7

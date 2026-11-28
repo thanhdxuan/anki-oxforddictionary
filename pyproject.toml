@@ -1,6 +1,6 @@
 [project]
 name = "oxford-lookup"
-version = "0.1.0"
+version = "0.1.0"  # unused
 description = "An Anki addon for automatically looking up audio file for a word from Oxford's Learner Dictionary"
 readme = "README.md"
 requires-python = ">=3.10"
