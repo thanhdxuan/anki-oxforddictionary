@@ -7,6 +7,8 @@ MANIFEST := $(TEMPDIR)/manifest.json
 ADDON_DIR := $(REPO_ROOT)/addon
 BIN_DIR := $(ADDON_DIR)/bin
 GOBACKEND_DIR := $(REPO_ROOT)/oxford-lookup
+TEMPLATE_DEV_DIR := $(REPO_ROOT)/template-dev
+TEMPLATES_DIR := $(REPO_ROOT)/templates
 SRCS := $(GOBACKEND_DIR)/cmd/oxford-lookup
 GO := go
 BUILD_FLAGS := -trimpath -ldflags "-s -w -X main.version=$(VERSION)"
@@ -16,7 +18,7 @@ PLATFORMS=linux/amd64 linux/arm64 darwin/amd64 darwin/arm64 windows/amd64
 
 ADDON_PACKAGE_NAME := oxford-lookup-$(VERSION).ankiaddon
 
-.PHONY: build test clean pytest be_test package
+.PHONY: build test clean pytest be_test package preview
 
 build:
 	@for platform in $(PLATFORMS); do \
@@ -41,6 +43,7 @@ package: clean build $(TEMPDIR)
 clean:
 	rm -f $(BIN_DIR)/$(BINARY_NAME)-*
 	rm -rf $(TEMPDIR) $(DIST_DIR)/$(ADDON_PACKAGE_NAME)
+	rm -rf $(TEMPLATE_DEV_DIR)/out
 
 test: pytest be_test
 
@@ -49,6 +52,9 @@ pytest:
 
 be_test:
 	go test -C $(GOBACKEND_DIR) ./...
+
+preview:
+	python $(TEMPLATE_DEV_DIR)/render.py
 
 
 $(TEMPDIR):
