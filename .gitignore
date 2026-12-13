@@ -39,3 +39,4 @@ __pycache__
 addon/bin/*
 .DS_Store
 dist
+template-dev/out/

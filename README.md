@@ -49,11 +49,11 @@ This Anki Decks including 8 fields:
   - `https://images.huffingtonpost.com/2016-09-27-1475000926-901492-2016bestworstcitiesforsoccerfans-thumb.jpg`
   - `~/Documents/images/audio.mp3`
 
-- VieDefinition
+- NativeDefinition
 
    The definition of this word in your native language.
 
-- EngDefinition
+- Definition
 
    The definition of this word in the language which you want to learn.
 
