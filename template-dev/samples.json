@@ -1,0 +1,46 @@
+[
+  {
+    "Word": "germany",
+    "WordType": "noun",
+    "IPA": "/ˈdʒɜːməni/",
+    "Audio": "https://www.oxfordlearnersdictionaries.com/media/english/uk_pron/g/ger/germa/germany_1_gb_5.mp3",
+    "Image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRXNCpgNsV2lNJxndrgPH-j4Fqq-BwgRpq-gGI8hd8eLruGjgpFFdCaz0c&s=10",
+    "Definition": "a country in central Europe",
+    "NativeDefinition": "Nước Đức",
+    "Examples": "She moved to Germany last year.",
+    "ExampleBlank": "She moved to _____ last year."
+  },
+  {
+    "Word": "chromatic",
+    "WordType": "adjective",
+    "IPA": "/krəˈmætɪk/",
+    "Audio": "",
+    "Image": "",
+    "Definition": "of the chromatic scale, a series of musical notes that rise and fall in semitones",
+    "NativeDefinition": "",
+    "Examples": "",
+    "ExampleBlank": ""
+  },
+  {
+    "Word": "rhythm",
+    "WordType": "noun",
+    "IPA": "/ˈrɪðəm/",
+    "Audio": "https://www.oxfordlearnersdictionaries.com/media/english/uk_pron/r/rhy/rhyth/rhythm__gb_1.mp3",
+    "Image": "",
+    "Definition": "",
+    "NativeDefinition": "nhịp điệu",
+    "Examples": "",
+    "ExampleBlank": ""
+  },
+  {
+    "Word": "minimal",
+    "WordType": "",
+    "IPA": "",
+    "Audio": "",
+    "Image": "",
+    "Definition": "",
+    "NativeDefinition": "",
+    "Examples": "",
+    "ExampleBlank": ""
+  }
+]

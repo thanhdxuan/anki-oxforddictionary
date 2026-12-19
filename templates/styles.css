@@ -9,7 +9,8 @@
 /* .sec-image     { display: none; } */
 /* .sec-native    { display: none; } */
 /* .sec-original  { display: none; } */
-/* .sec-example   { display: none; } */
+/* .sec-examples   { display: none; } */
+/* .sec-example-blank   { display: none; } */
 
 .card {
   padding-top: 2rem;
@@ -37,6 +38,11 @@ h2 {
 
 .sec-word {
   color: #1A3561;
+}
+
+.sec-example-blank {
+  color: #1A3561;
+  font-size: 2rem;
 }
 
 .left {

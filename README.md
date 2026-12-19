@@ -61,6 +61,12 @@ This Anki Decks including 8 fields:
 
    `How to use this word?`
 
+- ExampleBlank
+
+    The example with blank in the word which you are learning. To make you learn how to use the word.
+
+   `How to ___ this word?`
+
 ## Setting up
 
 - Copy content of `back_anki.html` and `front_anki.html` to `Front Template` and `Back Template` in your Anki Cards.

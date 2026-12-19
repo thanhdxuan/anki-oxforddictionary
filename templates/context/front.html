@@ -1,0 +1,24 @@
+<!--
+  Style note: Seems the blank div's font size is too big
+-->
+{{#ExampleBlank}}
+<section class="sec-example-blank">
+  {{ExampleBlank}}
+</section>
+<div class="input">
+  {{type:Word}}
+</div>
+{{hint:NativeDefinition}}
+{{/ExampleBlank}}
+
+<script>
+  function playSound(url) {
+    var a = new Audio(url);
+    a.play();
+  }
+  function soundBtnOnClick() {
+    var el = document.querySelector('[data-src-mp3]');
+    if (!el) return;              // no audio on this card
+    playSound(el.dataset.srcMp3.replaceAll("'", ""));
+  }
+</script>

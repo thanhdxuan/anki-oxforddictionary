@@ -1,0 +1,52 @@
+{{FrontSide}}
+
+<hr id="answer" />
+
+<div class="left">
+
+  {{#Definition}}
+  <h2>Definition</h2>
+  <section class="sec-original">
+    <h3 class="label">Definition</h3>
+    <div class="definition">
+      {{Definition}}
+    </div>
+  </section>
+  {{/Definition}}
+
+  <section class="sec-phonetics">
+    {{#Audio}}
+    <div class="play-button" data-src-mp3="{{Audio}}" onclick="soundBtnOnClick()"></div>
+    {{/Audio}}
+    {{#IPA}}
+    <span class="ipa">{{IPA}}</span>
+    {{/IPA}}
+  </section>
+
+  {{#NativeDefinition}}
+  <section class="sec-native">
+    <h3 class="label">Native Definition</h3>
+    <div class="definition">
+      {{NativeDefinition}}
+    </div>
+  </section>
+  {{/NativeDefinition}}
+  {{#Image}}
+  <section class="sec-image">
+    <img src="{{Image}}">
+  </section>
+  {{/Image}}
+
+  {{#Examples}}
+  <section class="sec-examples">
+    <h2 class="label">Examples</h2>
+    <div class="examples">
+      {{Examples}}
+    </div>
+  </section>
+  {{/Examples}}
+</div>
+
+<script>
+  soundBtnOnClick();
+</script>

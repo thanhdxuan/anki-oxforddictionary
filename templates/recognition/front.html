@@ -1,0 +1,37 @@
+<!--
+  Open: Should I add a typing field for the word's synonyms or native definition?
+-->
+<div class="word-n-type">
+  <section class="sec-word">
+    <h1>{{Word}}</h1>
+  </section>
+  {{#WordType}}
+  <section class="sec-word-type">
+    {{WordType}}
+  </section>
+  {{/WordType}}
+</div>
+<section class="sec-phonetics">
+  {{#Audio}}
+  <div class="play-button" data-src-mp3="{{Audio}}" onclick="soundBtnOnClick()"></div>
+  {{/Audio}}
+  {{#IPA}}
+  <span class="ipa">{{IPA}}</span>
+  {{/IPA}}
+</section>
+{{#Image}}
+<section class="sec-image">
+  <img src="{{Image}}">
+</section>
+{{/Image}}
+<script>
+  function playSound(url) {
+    var a = new Audio(url);
+    a.play();
+  }
+  function soundBtnOnClick() {
+    var el = document.querySelector('[data-src-mp3]');
+    if (!el) return;              // no audio on this card
+    playSound(el.dataset.srcMp3.replaceAll("'", ""));
+  }
+</script>
