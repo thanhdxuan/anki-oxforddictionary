@@ -1,0 +1,20 @@
+{{#Audio}}
+<section class="sec-phonetics">
+  <div class="play-button" data-src-mp3="{{Audio}}" onclick="soundBtnOnClick()"></div>
+</section>
+<div class="input">
+  {{type:Word}}
+</div>
+{{/Audio}}
+<script>
+  function playSound(url) {
+    var a = new Audio(url);
+    a.play();
+  }
+  function soundBtnOnClick() {
+    var el = document.querySelector('[data-src-mp3]');
+    if (!el) return;              // no audio on this card
+    playSound(el.dataset.srcMp3.replaceAll("'", ""));
+  }
+  soundBtnOnClick(); // Audio (auto play)
+</script>

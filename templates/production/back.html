@@ -1,0 +1,36 @@
+{{FrontSide}}
+
+<hr id="answer" />
+
+<div class="left">
+  <div class="word-n-type">
+    <section class="sec-word">
+      <h1 id="cloze">{{Word}}</h1>
+    </section>
+    {{#WordType}}
+    <section class="sec-word-type">
+      {{WordType}}
+    </section>
+    {{/WordType}}
+  </div>
+  <section class="sec-phonetics">
+    {{#Audio}}
+    <div class="play-button" data-src-mp3="{{Audio}}" onclick="soundBtnOnClick()"></div>
+    {{/Audio}}
+    {{#IPA}}
+    <span class="ipa">{{IPA}}</span>
+    {{/IPA}}
+  </section>
+
+  {{#Examples}}
+  <section class="sec-examples">
+    <h2 class="label">Examples</h2>
+    <div class="examples">
+      {{Examples}}
+    </div>
+  </section>
+  {{/Examples}}
+</div>
+<script>
+  soundBtnOnClick();
+</script>

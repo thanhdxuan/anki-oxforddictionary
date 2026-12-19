@@ -1,13 +1,19 @@
 {{FrontSide}}
 
+<!--
+  NOTE: Should I align audio button and IPA (currently in left) with anki's word comparing (currently in center)?
+-->
 <hr id="answer" />
 
 <div class="left">
+  {{#IPA}}
+  <span class="ipa">{{IPA}}</span>
+  {{/IPA}}
 
   {{#Definition}}
   <h2>Definition</h2>
   <section class="sec-original">
-    <h3 class="label">English</h3>
+    <h3 class="label">Definition</h3>
     <div class="definition">
       {{Definition}}
     </div>
@@ -16,12 +22,17 @@
 
   {{#NativeDefinition}}
   <section class="sec-native">
-    <h3 class="label">Tiếng Việt</h3>
+    <h3 class="label">Native Definition</h3>
     <div class="definition">
       {{NativeDefinition}}
     </div>
   </section>
   {{/NativeDefinition}}
+  {{#Image}}
+  <section class="sec-image">
+    <img src="{{Image}}">
+  </section>
+  {{/Image}}
 
 
   {{#Examples}}
@@ -33,7 +44,3 @@
   </section>
   {{/Examples}}
 </div>
-
-<script>
-  soundBtnOnClick();
-</script>

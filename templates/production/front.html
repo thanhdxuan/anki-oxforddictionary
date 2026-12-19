@@ -1,0 +1,39 @@
+<!--
+  NOTE: Must to hide all word contain {{Word}} in {{Definition}}
+-->
+{{#Definition}}
+<h2>Definition</h2>
+<section class="sec-original">
+  <h3 class="label">Definition</h3>
+  <div class="definition">
+    {{Definition}}
+  </div>
+</section>
+
+{{#NativeDefinition}}
+<section class="sec-native">
+  <h3 class="label">Native Definition</h3>
+  <div class="definition">
+    {{NativeDefinition}}
+  </div>
+</section>
+{{/NativeDefinition}}
+{{#WordType}}
+<section class="sec-word-type">
+  {{WordType}}
+</section>
+{{/WordType}}
+{{type:Word}}
+{{/Definition}}
+
+<script>
+  function playSound(url) {
+    var a = new Audio(url);
+    a.play();
+  }
+  function soundBtnOnClick() {
+    var el = document.querySelector('[data-src-mp3]');
+    if (!el) return;              // no audio on this card
+    playSound(el.dataset.srcMp3.replaceAll("'", ""));
+  }
+</script>
