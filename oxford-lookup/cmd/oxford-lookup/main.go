@@ -47,8 +47,8 @@ func run() int {
 		case errors.Is(err, oxford.ErrNotFound):
 			out = &errorOutput{Word: *word, Error: "not_found", Message: err.Error()}
 			exit = 1
-		case errors.Is(err, oxford.ErrNoAudio):
-			out = &errorOutput{Word: *word, Error: "no_audio", Message: err.Error()}
+		case errors.Is(err, oxford.ErrNoEntry):
+			out = &errorOutput{Word: *word, Error: "no_entry", Message: err.Error()}
 			exit = 1
 		default:
 			out = &errorOutput{Word: *word, Error: "network", Message: err.Error()}
