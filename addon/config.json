@@ -1,6 +1,14 @@
 {
   "word_field": "Word",
+  "wordtype_field": "WordType",
+  "ipa_field": "IPA",
   "audio_field": "Audio",
+  "image_field": "Image",
+  "def_field": "Definition",
+  "examples_field": "Examples",
+  "exampleblank_field": "ExampleBlank",
+  "max_examples_per_definition": 2,
+  "strip_html": false,
   "timeout_seconds": 5,
   "overwrite_existing": true
 }
