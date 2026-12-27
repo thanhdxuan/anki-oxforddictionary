@@ -63,7 +63,7 @@ class GoBackend:
         exit_code = resp.returncode
 
         if exit_code != 0:
-            if exit_code == 1:  # no_audio or not_found
+            if exit_code == 1:  # no_entry or not_found
                 raise OxfordLookupError()
             if exit_code == 2:  # network
                 raise OxfordLookupFailed()
